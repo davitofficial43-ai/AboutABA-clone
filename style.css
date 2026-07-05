@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contain1{
+    width: 100%;
+    height: 145px;
+    display: flex;
+    gap: 10px;
+    /* background-color: rgb(195, 94, 94); */
+}
+.box{
+    width: 100px;
+    /* height: 120px; */
+    /* background-color: rgb(175, 168, 168); */
+}
+
+.logo{
+    width: 100%;
+    /* height: 100%; */
+    object-fit: cover;
+    margin-left: 150px;
+}
+.contain2{
+    margin-left: 450px;
+}
+.about{
+    padding-top: 60px;
+}
+.body1{
+    width: 100%;
+    /* height: 300px; */
+    background-color: gray;
+}
+/* Main Bar Style */
+.navbar {
+  background-color: #003a5d; /* Dark navy color */
+  padding: 10px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Horizontal Alignment */
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual Links */
+.nav-links li {
+  position: relative; /* Crucial for positioning dropdowns */
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  display: block;
+  font-weight: 500;
+}
+
+/* Hover State */
+.nav-links a:hover {
+  background-color: #002b47;
+}
+
+/* Downward arrow indicator spacing */
+.arrow {
+  font-size: 10px;
+  margin-left: 5px;
+}
+/* Hide menus initially */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #002b47;
+  list-style: none;
+  padding: 0;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Display on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Dropdown items text layout */
+.dropdown-menu li a {
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+.banner{
+    padding: 0px 150px 0px 150px;
+}
+.link{
+    margin-left: 170px;
+}
+.img{
+  float: left;
+  width: auto; 
+  height: 60px; 
+  margin-right: 20px;
+}
+.list1{
+  list-style-type: square;
+}
+.hr{
+  margin: 6px;
+}
+.link1{
+  padding-left: 20px;
+  text-decoration: none;
+}
+.awardsimg{
+  width: 100%;
+}
+.license{
+  width: 150px;
+  /* height: ; */
+  /* margin-left: 20px; */
+  /* cursor: pointer; */
+}
+.printer, .share, .top{
+  width: 15px;
+}
+
+.footer{
+    width: 100%;
+    height: 250px;
+    /* background-color: gray; */
+}
+.ftop{
+  background-color: white;
+  padding-left: 150px;
+}
+
+.contacticon{
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+}
+.fbuttom{
+  background-color: #002b47; 
+
+}
+.flogo{
+  width: auto;
+  height: 20px;
+  margin-left: 150px;
+  margin-top: 20px;
+}
+.fright{
+  margin-left: 500px;
+  color: white;
+}
+.fRbuttom{
+  font-size: 14px;
+  font-family: sans-serif;
+}
